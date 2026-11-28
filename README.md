@@ -31,6 +31,7 @@ El proyecto **no diagnostica escoliosis, no predice su aparición ni su progresi
 | 4 | Plan de análisis del cuaderno 10 registrado en OSF ([doi:10.17605/OSF.IO/KP5DU](https://doi.org/10.17605/OSF.IO/KP5DU)) | Completado |
 | 5 | Cálculo del ángulo coronal en RSNA y Mendeley según el plan registrado (`notebooks/10_angulo_coronal_externo.ipynb`) | Completado |
 | 5 | Exploración de los resultados del cuaderno 10 (`notebooks/11_exploracion_angulo_coronal.ipynb`) | Completado |
+| 6 | Análisis del error de la medición y comparación entre los tres conjuntos (`notebooks/12_estructura_del_error.ipynb`) | Completado |
 
 ## Semanas 1 a 4: reproducción del método y preparación de los datos externos
  
@@ -104,15 +105,37 @@ Por último, se evaluó un *spline* cúbico suavizado como alternativa para esti
  
 Estos análisis son exploratorios. No modifican el plan registrado del cuaderno 10 ni sus resultados principales. Cualquier cambio metodológico que surja de ellos deberá registrarse antes de evaluarse en nuevos análisis.
  
+## Semana 6: estructura del error
+ 
+### Cuaderno 12: análisis exploratorio
+ 
+Hasta el cuaderno 11, el error de medición se resumía mediante un único valor por conjunto de datos. En el cuaderno 12 se profundizó en su comportamiento para entender qué tan confiable es una medición individual y qué factores pueden influir en ella. El análisis se realizó a partir de las tablas generadas en los cuadernos anteriores, sin volver a procesar imágenes ni a ejecutar el script ni los segmentadores. Todos los análisis de esta etapa son exploratorios.
+ 
+El principal hallazgo es que el error no se mantiene constante en todo el rango de medición. A medida que aumenta la magnitud de la curva, también aumenta la diferencia que puede existir entre las mediciones T1 y T2 de un mismo paciente. Esto tiene especial importancia alrededor del umbral de 10°, donde una medición situada aproximadamente entre 8° y 12° puede quedar a uno u otro lado del umbral al repetir el procedimiento. Sin embargo, el ruido de medición que no comparten T1 y T2 no alcanza por sí solo valores cercanos a 10°. Esto no descarta errores que afecten igual a ambas secuencias, como una segmentación equivocada en las dos.
+ 
+También se encontró que el ángulo es más reproducible que los niveles vertebrales que lo definen. T1 y T2 seleccionan el mismo par de discos en aproximadamente la mitad de los estudios, aunque el conjunto de pares cuyos ángulos son similares al máximo contiene el par seleccionado por la otra secuencia en más del 90 % de los casos. Por esta razón, informar un conjunto pequeño de pares posibles puede representar mejor la incertidumbre anatómica que señalar un único par.
+ 
+La proporción de estudios con ángulos de 10° o más varía considerablemente entre los conjuntos analizados. Se obtuvo un 4,1 % en Mendeley, un 15,1 % en RSNA y un 23,5 % en SPIDER. Dentro de RSNA, la proporción también cambió mucho entre grupos de estudios con distinta huella de protocolo, es decir, con distinta resolución y grosor de corte. Esto sugiere diferencias entre centros o poblaciones que no se pueden identificar con los datos disponibles. Estas cifras describen las muestras disponibles y no deben interpretarse como prevalencias de escoliosis. La fórmula utilizada también influye en los resultados. Al aplicar la fórmula del método publicado, las proporciones aumentan entre dos y tres puntos porcentuales respecto a la fórmula principal del proyecto.
+ 
+Otro resultado importante fue la justificación geométrica de la fórmula principal. Esta reproduce la línea que une los extremos laterales de cada cara de disco vista de frente. Las simulaciones también mostraron que continúa siendo la aproximación más cercana cuando la cara presenta cierta rotación dentro de su propio plano. Esto respalda su elección desde el punto de vista geométrico, aunque todavía no demuestra que coincida con la línea que utilizaría un especialista durante una medición clínica.
+ 
+A partir de la estructura del error se desarrolló un intervalo de incertidumbre para cada medición. Después de corregir su posición y ajustar su amplitud según la magnitud del ángulo, el intervalo de cada medición contuvo el ángulo obtenido con la otra secuencia en el 95,0 % de los estudios de Mendeley y en el 93,0 % de los de RSNA, cerca del 95 % esperado. En cambio, las variables disponibles en las tablas no permitieron construir una puntuación suficientemente fiable para anticipar qué estudios presentarían mayores discrepancias entre secuencias. Para avanzar en esa dirección sería necesario incorporar información visual de las imágenes y las máscaras.
+ 
+El análisis también dejó dos observaciones que requieren mayor investigación. En los tres conjuntos se encontró un predominio de ángulos con convexidad hacia la izquierda, incluso entre las curvas de menor magnitud, por lo que podría deberse en parte a la posición del paciente o a la orientación de las imágenes. Además, en RSNA se observó una asociación entre una menor altura discal estimada y ángulos mayores. Esta relación podría tener un componente degenerativo, pero los datos disponibles no permiten confirmarlo. Ambas observaciones deben considerarse hipótesis y no conclusiones clínicas.
+ 
+En conjunto, estos resultados no modifican el análisis registrado previamente en el cuaderno 10. Su propósito es ampliar la comprensión del comportamiento de la medición y aportar evidencia para definir por escrito el método antes de compararlo con una referencia externa. Entre las propuestas que se desprenden de este análisis están utilizar únicamente los discos lumbares para el resultado principal, acompañar cada ángulo de un intervalo de incertidumbre dependiente de su magnitud, informar los posibles pares de discos que definen la curva y tratar con especial cautela las mediciones cercanas a 10°.
+ 
+Los análisis completos, las tablas y las gráficas se encuentran en el cuaderno 12 y en `salidas/resultados_semana6/12_estructura_del_error/`.
+ 
 ## Interpretación y limitaciones
  
-Los resultados de las cinco primeras semanas describen la reproducción del método, su comportamiento ante variaciones técnicas y su repetibilidad en dos conjuntos externos. **No demuestran la exactitud clínica de la medición ni su capacidad para diagnosticar escoliosis.**
+Los resultados de las seis primeras semanas describen la reproducción del método, su comportamiento ante variaciones técnicas y su repetibilidad en dos conjuntos externos. **No demuestran la exactitud clínica de la medición ni su capacidad para diagnosticar escoliosis.**
  
 Ninguno de los conjuntos utilizados proporciona un ángulo de Cobb de referencia medido por especialistas sobre radiografías en bipedestación. Por tanto, no es posible establecer cuánto se aproxima el resultado del algoritmo a una medición clínica de referencia.
  
 También existen limitaciones relacionadas con los propios datos. RSNA no conserva en las cabeceras disponibles la institución, el fabricante y modelo del escáner, el campo magnético, el sexo ni la edad de los pacientes. Aunque el conjunto original procede de varias instituciones, no es posible asignar cada estudio a su centro de origen. Mendeley, por su parte, procede de un único escáner. Además, aunque la población objetivo son adultos, no puede comprobarse que todos los estudios analizados lo sean, porque SPIDER solo informa la edad de 41 de 218 pacientes y RSNA no conserva la edad. En consecuencia, el proyecto puede estudiar diferencias entre conjuntos y características técnicas recuperables, pero no estimar directamente el efecto de distintos hospitales o equipos.
  
-La repetibilidad entre T1 y T2 tampoco equivale a reproducibilidad entre adquisiciones independientes, porque ambas secuencias pertenecen al mismo estudio y se procesan con el mismo segmentador. Además, los resultados dependen de la cobertura anatómica de las máscaras, de la selección del par de discos y de la calidad de la segmentación.
+La repetibilidad entre T1 y T2 tampoco equivale a reproducibilidad entre adquisiciones independientes, porque ambas secuencias pertenecen al mismo estudio y se procesan con el mismo segmentador. Además, los resultados dependen de la cobertura anatómica de las máscaras, de la selección del par de discos y de la calidad de la segmentación. Además, el error aumenta con el tamaño del ángulo, así que los resultados cercanos a 10° son los menos seguros.
  
 El siguiente paso necesario para avanzar hacia una validación clínica es disponer de mediciones de referencia realizadas por especialistas y asociadas a las imágenes correspondientes. Esa comparación permitirá estudiar la concordancia con el Cobb radiográfico y determinar qué utilidad, si alguna, puede tener la medición obtenida en RM.
  
@@ -132,7 +155,7 @@ Antes de calcular cualquier ángulo en RSNA o Mendeley, el 31 de octubre de 2026
 - DOI: [10.17605/OSF.IO/KP5DU](https://doi.org/10.17605/OSF.IO/KP5DU)
 - Copia del plan: `salidas/resultados_semana4/09_segmentacion_externa/plan_analisis_cuaderno_10.md`
 - SHA-256: `14548723494df98ce3fa0e78135a7c7dbe1317e985dadbdee97943f3e35f970b`
-El cuaderno 10 verifica esta huella antes de comenzar el análisis. El plan se ejecutó sin desviaciones. Las aclaraciones y los análisis agregados después de conocer los resultados se identificaron por separado como exploratorios, al igual que los análisis del cuaderno 11.
+El cuaderno 10 verifica esta huella antes de comenzar el análisis. El plan se ejecutó sin desviaciones. Las aclaraciones y los análisis agregados después de conocer los resultados se identificaron por separado como exploratorios, al igual que los análisis de los cuadernos 11 y 12.
  
 El estudio evalúa propiedades de medición, no exactitud diagnóstica. Los resultados y las tablas correspondientes se encuentran en `salidas/resultados_semana5/`.
  
@@ -142,7 +165,7 @@ Los conjuntos de datos no están incluidos en este repositorio ni se descargan a
  
 SPIDER se descarga desde Zenodo (DOI: [10.5281/zenodo.10159290](https://doi.org/10.5281/zenodo.10159290), versión v4) y es necesario para todos los cuadernos.
  
-Los cuadernos 08 a 11 requieren, además, los dos conjuntos externos:
+Los cuadernos 08 a 12 requieren, además, los dos conjuntos externos:
  
 - **RSNA LumbarDISC.** Se descarga mediante la API de Kaggle después de aceptar las reglas de la competición RSNA 2024 Lumbar Spine Degenerative Classification. Su uso está sujeto a las condiciones de la competición, que incluyen restricciones de uso comercial y de redistribución.
 - **Lumbar Spine MRI Dataset de Mendeley.** Se descarga desde Mendeley Data, junto con las notas de los radiólogos asociadas a los estudios.
@@ -154,6 +177,7 @@ Los cuadernos deben ejecutarse en orden, porque los posteriores utilizan resulta
 - El cuaderno 09 utiliza la selección realizada en el 08 y las máscaras generadas en Kaggle.
 - El cuaderno 10 utiliza las máscaras y tablas del 09, junto con los planos calculados en los cuadernos 03 y 05.
 - El cuaderno 11 trabaja sobre las tablas del cuaderno 10, sin volver a ejecutar el script ni el segmentador.
+- El cuaderno 12 trabaja sobre las tablas de los cuadernos anteriores, también sin volver a ejecutar el script ni el segmentador.
 Solo la segmentación automática requiere GPU y se ejecuta por separado del resto del análisis. En el cuaderno 05 se activa mediante `CORRER_SEGMENTACION = True` y tomó entre 1 y 13 minutos por serie, según el segmentador y las condiciones de ejecución.
  
 Las series de RSNA y Mendeley se segmentan en Kaggle mediante los cuadernos de `notebooks/kaggle/`. En las pruebas realizadas con dos GPU T4, el procesamiento tomó alrededor de 25 segundos por serie en cada GPU.
@@ -196,5 +220,7 @@ Open and independent research reproduction of an automated method for estimating
 **Week 5:** Notebook 10 executed the preregistered analysis without deviations. T1–T2 agreement was high, with limits of agreement of −1.65° to 1.63° in Mendeley and −2.08° to 1.89° in RSNA, and ICC(A,1) values of 0.956 and 0.978, respectively. This agreement is an optimistic estimate because both sequences share the same patient, session and segmenter. Hypothesis H1 was met in both datasets, although a post hoc exploratory analysis showed that the narrower limits obtained with the projected lateral axis mainly reflect its smaller angle scale. In T1, 4.1% of Mendeley studies and 15.1% of RSNA studies reached 10° or more; these percentages are not scoliosis prevalence estimates.
  
 Notebook 11 explored the results from the planes, centroids and tables of notebook 10, without rerunning the script or the segmenter. Visual review of the 20 highest-angle Mendeley series without a scoliosis mention in their reports classified 12 as curves with correct segmentation, three as segmentation errors and five as uncertain. Restricting the measurement to lumbar discs reduced the proportion of studies reaching 10° to 3.5% in Mendeley and 12.3% in RSNA, while slightly improving repeatability. Some quality flags were associated with higher angles in Mendeley, so they should not be used as automatic exclusion criteria without further evaluation. A smoothed cubic spline worsened the centroid-based estimator and was not retained.
+ 
+**Week 6:** Notebook 12 took a closer look at the measurement error, using the existing tables without reprocessing any images. All of its analyses are exploratory. The error grows with the size of the angle, so results close to 10° are the least certain: an angle between about 8° and 12° could fall on either side of the threshold if the measurement were repeated. Measurement noise that is not shared by T1 and T2 does not reach values near 10° on its own, although this does not rule out errors that affect both sequences in the same way, such as the same segmentation mistake. T1 and T2 usually give a similar angle but attribute it to a different pair of discs in about half of the studies, so reporting a small set of likely pairs is more faithful than reporting one. The share of studies reaching 10° or more differs widely between datasets (4.1% in Mendeley, 15.1% in RSNA and 23.5% in SPIDER), also varies widely within RSNA across protocol fingerprints, and is not a scoliosis prevalence. The project's main formula was shown to reproduce the line joining the lateral extremes of each disc face seen from the front. A per-measurement uncertainty interval, adjusted for angle magnitude, contained the other sequence's angle in 95.0% of Mendeley and 93.0% of RSNA studies, while the information in the tables was not enough to predict automatically which measurements would have larger errors. These results do not change the preregistered analysis of notebook 10; they provide evidence for defining the method in writing before comparing it with an external reference.
  
 None of the datasets provides an independently measured reference Cobb angle. Therefore, these results describe technical reproducibility and measurement behaviour, not clinical accuracy or diagnostic performance. Validation against specialist measurements, ideally with a radiographic standing Cobb reference, remains a necessary next step.
