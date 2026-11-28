@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "Si usas este software, cítalo con estos metadatos. If you use this software, please cite it using these metadata."
-title: "Cobb coronal en RM lumbar sagital: reproducción abierta y prueba de robustez"
+title: "Cobb coronal en RM lumbar sagital: reproducción abierta y evaluación de robustez"
 abstract: >-
   Research-only, open and independent reproduction of automated coronal Cobb
   angle measurement on routine sagittal lumbar MRI, using the public SPIDER
@@ -12,7 +12,12 @@ abstract: >-
   for the external measurement study. Version 0.0.5 adds that preregistered
   study (T1-T2 agreement, per-face error, noise floor and distribution of the
   angle in both external datasets) and an exploratory follow-up of its
-  results. Not a medical device; not for diagnosis.
+  results. Version 0.0.6 adds an exploratory analysis of the structure of the
+  measurement error (agreement as a function of angle magnitude, error by
+  vertebral level, empirical noise floor, stability of the selected disc pair
+  and a per-measurement uncertainty interval) and a comparison of the three
+  datasets with the same segmenter and formulas. Not a medical device; not
+  for diagnosis.
 
 type: software
 authors:
@@ -22,8 +27,8 @@ authors:
     affiliation: "Escuela Colombiana de Ingeniería Julio Garavito; Universidad del Rosario"
 license: Apache-2.0
 repository-code: "https://github.com/FabianND/cobb-rm-lumbar"
-version: "0.0.5"
-date-released: "2026-11-02"
+version: "0.0.6"
+date-released: "2026-11-28"
 doi: "10.5281/zenodo.23410108"
 identifiers:
   - type: doi
@@ -41,6 +46,9 @@ identifiers:
   - type: doi
     value: "10.5281/zenodo.23848342"
     description: "DOI de la versión v0.0.4"
+  - type: doi
+    value: "10.5281/zenodo.23889556"
+    description: "DOI de la versión v0.0.5"
 keywords:
   - scoliosis
   - Cobb angle
@@ -51,6 +59,7 @@ keywords:
   - Mendeley Lumbar Spine MRI Dataset
   - preregistration
   - measurement properties
+  - measurement uncertainty
 
 references:
   - type: article
