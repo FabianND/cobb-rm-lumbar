@@ -1,0 +1,80 @@
+{
+  "metodo": "v1",
+  "fecha": "2026-12-06",
+  "formula": "eje lateral proyectado",
+  "variantes": {
+    "sigma": [
+      "S9",
+      "σ por nivel, cota superior del 95 %"
+    ],
+    "rho": [
+      "R1",
+      "Pearson"
+    ],
+    "discos": [
+      "D1",
+      "correlación entre discos vecinos"
+    ],
+    "dist": [
+      "E3",
+      "t de Student, colas sin el 0,5 % extremo"
+    ],
+    "recta": [
+      "B5",
+      "mínimos cuadrados sin el 1 % extremo"
+    ],
+    "aref": [
+      "A6",
+      "6°"
+    ],
+    "grasa": [
+      "G5",
+      "estudios sin supresión, k por momentos de las caras sin la parte común"
+    ]
+  },
+  "elegida_por_la_regla": true,
+  "sigma_por_nivel_grados": {
+    "T12-L1": 0.4368,
+    "L1-L2": 0.4111,
+    "L2-L3": 0.4371,
+    "L3-L4": 0.4284,
+    "L4-L5": 0.4224,
+    "L5-L6": 0.4074,
+    "L5-S": 0.3264
+  },
+  "sigma_por_nivel_y_cara_grados": null,
+  "sigma_global_grados": 0.4074,
+  "rho": 0.55,
+  "rho_por_nivel": null,
+  "correlacion_entre_discos_vecinos": 0.1905,
+  "parte_comun_de_la_serie": 0.0,
+  "grados_de_libertad_t": 5.862,
+  "b0": 0.4249,
+  "b1": 0.01599,
+  "A_ref_grados": 6.0,
+  "factor_k_grasa_suprimida": 1.7759,
+  "umbral_grasa_log10": -0.091,
+  "repeticiones": 2000,
+  "umbral_grados": 10.0,
+  "origen": {
+    "estudios_con_T1_y_T2": {
+      "mendeley": 490,
+      "rsna": 1311
+    },
+    "estudios_con_supresion_para_k": {
+      "mendeley": 19,
+      "rsna": 659
+    },
+    "caras_por_nivel": {
+      "T12-L1": 3582,
+      "L1-L2": 3588,
+      "L2-L3": 3592,
+      "L3-L4": 3594,
+      "L4-L5": 3594,
+      "L5-L6": 16,
+      "L5-S": 3582
+    },
+    "conjuntos": "Mendeley (Lumbar Spine MRI Dataset) y RSNA LumbarDISC",
+    "segmentador": "TotalSpineSeg 20260807, pesos r20260730"
+  }
+}

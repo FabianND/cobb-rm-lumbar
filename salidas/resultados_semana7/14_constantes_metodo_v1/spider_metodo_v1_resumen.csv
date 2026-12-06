@@ -1,0 +1,13 @@
+,valor
+series,406.0
+estudios_con_T1_y_T2,190.0
+estudios_sin_supresion,208.0
+estudios_con_supresion,2.0
+estudios_sin_clasificar,6.0
+con_disco_excluido_pct,0.24630541871921183
+ancho_limites_T1_T2,2.297884719688136
+icc_a1,0.994905132862508
+cobertura_repeticion_pct,97.36842105263158
+cobertura_repeticion_sin_supresion_pct,97.3404255319149
+cobertura_repeticion_con_supresion_pct,100.0
+ge10_T1_pct,22.105263157894736

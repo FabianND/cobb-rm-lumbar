@@ -1,0 +1,44 @@
+seccion,indicador,valor
+ángulo v1,mendeley · método v1 · ancho de los límites T1–T2,2.85
+ángulo v1,"mendeley · método v1, T2 sin supresión · ancho de los límites T1–T2",2.79
+ángulo v1,rsna · método v1 · ancho de los límites T1–T2,3.32
+ángulo v1,"rsna · método v1, T2 con supresión · ancho de los límites T1–T2",4.02
+ángulo v1,"rsna · método v1, T2 sin supresión · ancho de los límites T1–T2",2.91
+constantes,variantes,"S9, R1, D1, E3, B5, A6, G5"
+constantes,σ por nivel (°),"T12-L1 0.4368, L1-L2 0.4111, L2-L3 0.4371, L3-L4 0.4284, L4-L5 0.4224, L5-L6 0.4074, L5-S 0.3264"
+constantes,rho,0.55
+constantes,correlacion_entre_discos_vecinos,0.1905
+constantes,parte_comun_de_la_serie,0.0
+constantes,grados_de_libertad_t,5.862
+constantes,b0,0.4249
+constantes,b1,0.01599
+constantes,A_ref_grados,6.0
+constantes,factor_k_grasa_suprimida,1.7759
+cobertura (mismos estudios),"mendeley con supresión [0, 5)",95.8 % de 24 series
+cobertura (mismos estudios),"mendeley con supresión [5, 8)",83.3 % de 6 series
+cobertura (mismos estudios),"mendeley con supresión [8, 10)",80.0 % de 5 series
+cobertura (mismos estudios),"mendeley con supresión [10, 90)",100.0 % de 3 series
+cobertura (mismos estudios),"mendeley sin supresión [0, 5)",95.2 % de 669 series
+cobertura (mismos estudios),"mendeley sin supresión [5, 8)",92.9 % de 240 series
+cobertura (mismos estudios),"mendeley sin supresión [8, 10)",93.0 % de 43 series
+cobertura (mismos estudios),"mendeley sin supresión [10, 90)",96.4 % de 28 series
+cobertura (mismos estudios),"rsna con supresión [0, 5)",94.8 % de 811 series
+cobertura (mismos estudios),"rsna con supresión [5, 8)",95.1 % de 371 series
+cobertura (mismos estudios),"rsna con supresión [8, 10)",94.0 % de 67 series
+cobertura (mismos estudios),"rsna con supresión [10, 90)",89.9 % de 69 series
+cobertura (mismos estudios),"rsna sin supresión [0, 5)",95.3 % de 1325 series
+cobertura (mismos estudios),"rsna sin supresión [5, 8)",94.2 % de 668 series
+cobertura (mismos estudios),"rsna sin supresión [8, 10)",94.8 % de 212 series
+cobertura (mismos estudios),"rsna sin supresión [10, 90)",96.9 % de 417 series
+SPIDER,series,406.0
+SPIDER,estudios_con_T1_y_T2,190.0
+SPIDER,estudios_sin_supresion,208.0
+SPIDER,estudios_con_supresion,2.0
+SPIDER,estudios_sin_clasificar,6.0
+SPIDER,con_disco_excluido_pct,0.246
+SPIDER,ancho_limites_T1_T2,2.298
+SPIDER,icc_a1,0.995
+SPIDER,cobertura_repeticion_pct,97.368
+SPIDER,cobertura_repeticion_sin_supresion_pct,97.34
+SPIDER,cobertura_repeticion_con_supresion_pct,100.0
+SPIDER,ge10_T1_pct,22.105

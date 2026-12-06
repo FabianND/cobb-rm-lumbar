@@ -1,0 +1,80 @@
+estimado_con,familia,variante,descripcion,valor
+todos los estudios,sigma,S1,un σ global,"T12-L1 0.454, L1-L2 0.454, L2-L3 0.454, L3-L4 0.454, L4-L5 0.454, L5-L6 0.454, L5-S 0.454 · global 0.454"
+todos los estudios,sigma,S2,σ por nivel,"T12-L1 0.466, L1-L2 0.449, L2-L3 0.467, L3-L4 0.500, L4-L5 0.457, L5-L6 0.454, L5-S 0.380 · global 0.454"
+todos los estudios,sigma,S3,"σ por nivel, robusto (MAD)","T12-L1 0.369, L1-L2 0.361, L2-L3 0.367, L3-L4 0.372, L4-L5 0.337, L5-L6 0.347, L5-S 0.284 · global 0.347"
+todos los estudios,sigma,S4,"σ por nivel, sin el 1 % extremo","T12-L1 0.425, L1-L2 0.408, L2-L3 0.418, L3-L4 0.438, L4-L5 0.397, L5-L6 0.404, L5-S 0.333 · global 0.404"
+todos los estudios,sigma,S5,σ en tres grupos de niveles,"T12-L1 0.466, L1-L2 0.472, L2-L3 0.472, L3-L4 0.472, L4-L5 0.420, L5-L6 0.420, L5-S 0.420 · global 0.454"
+todos los estudios,sigma,S6,"σ por nivel, conjuntos con igual peso","T12-L1 0.459, L1-L2 0.437, L2-L3 0.462, L3-L4 0.482, L4-L5 0.432, L5-L6 0.441, L5-S 0.361 · global 0.441"
+todos los estudios,sigma,S7,"σ por nivel, encogido hacia el global","T12-L1 0.465, L1-L2 0.449, L2-L3 0.467, L3-L4 0.499, L4-L5 0.457, L5-L6 0.454, L5-S 0.380 · global 0.454"
+todos los estudios,sigma,S8,σ por nivel y cara,"T12-L1 0.466, L1-L2 0.449, L2-L3 0.467, L3-L4 0.500, L4-L5 0.457, L5-L6 0.454, L5-S 0.380 · global 0.454"
+todos los estudios,sigma,S9,"σ por nivel, cota superior del 95 %","T12-L1 0.473, L1-L2 0.456, L2-L3 0.475, L3-L4 0.508, L4-L5 0.464, L5-L6 0.458, L5-S 0.386 · global 0.458"
+todos los estudios,rho,R0,caras independientes (solo referencia),0.000
+todos los estudios,rho,R1,Pearson,0.524
+todos los estudios,rho,R2,Spearman llevado a Pearson,0.462
+todos los estudios,rho,R3,"Pearson, conjuntos con igual peso",0.500
+todos los estudios,rho,R4,Pearson sin el 1 % extremo,0.443
+todos los estudios,rho,R5,Pearson por grupo de niveles,"0.524, T12-L1 0.463, L1-L2 0.529, L2-L3 0.529, L3-L4 0.529, L4-L5 0.554, L5-L6 0.554, L5-S 0.554"
+todos los estudios,discos,D1,correlación entre discos vecinos,0.161
+todos los estudios,discos,D2,parte común a las caras de la serie,0.127
+todos los estudios,dist,E2,"t de Student, colas de todos los datos",4.500
+todos los estudios,dist,E3,"t de Student, colas sin el 0,5 % extremo",6.100
+todos los estudios,recta,B0,sin ajuste por magnitud,"0.607, 0.0000"
+todos los estudios,recta,B1,mínimos cuadrados,"0.469, 0.0246"
+todos los estudios,recta,B2,"mínimos cuadrados, conjuntos con igual peso","0.448, 0.0266"
+todos los estudios,recta,B3,Theil–Sen,"0.378, 0.0189"
+todos los estudios,recta,B4,medias por tramo,"0.470, 0.0243"
+todos los estudios,recta,B5,mínimos cuadrados sin el 1 % extremo,"0.485, 0.0170"
+todos los estudios,recta,B6,Huber,"0.438, 0.0169"
+todos los estudios,recta,B7,"mediana, llevada a la media","0.425, 0.0236"
+todos los estudios,recta,B8,mínimos cuadrados contra el ángulo de cada serie,"0.470, 0.0244"
+todos los estudios,aref,A1,mediana conjunta,4.49
+todos los estudios,aref,A2,media conjunta,5.61
+todos los estudios,aref,A3,media de las medianas de cada conjunto,4.26
+todos los estudios,aref,A4,4°,4.00
+todos los estudios,aref,A5,5°,5.00
+todos los estudios,aref,A6,6°,6.00
+todos los estudios,aref,A7,3°,3.00
+todos los estudios,aref,A8,mediana de los ángulos de cada serie,4.48
+todos los estudios,aref,A9,media recortada al 10 %,4.87
+todos los estudios,factor k de la grasa,K0,,1.000
+solo sin supresión,sigma,S1,un σ global,"T12-L1 0.404, L1-L2 0.404, L2-L3 0.404, L3-L4 0.404, L4-L5 0.404, L5-L6 0.404, L5-S 0.404 · global 0.404"
+solo sin supresión,sigma,S2,σ por nivel,"T12-L1 0.428, L1-L2 0.403, L2-L3 0.429, L3-L4 0.420, L4-L5 0.414, L5-L6 0.404, L5-S 0.320 · global 0.404"
+solo sin supresión,sigma,S3,"σ por nivel, robusto (MAD)","T12-L1 0.329, L1-L2 0.318, L2-L3 0.335, L3-L4 0.327, L4-L5 0.293, L5-L6 0.306, L5-S 0.248 · global 0.306"
+solo sin supresión,sigma,S4,"σ por nivel, sin el 1 % extremo","T12-L1 0.381, L1-L2 0.366, L2-L3 0.374, L3-L4 0.380, L4-L5 0.344, L5-L6 0.354, L5-S 0.274 · global 0.354"
+solo sin supresión,sigma,S5,σ en tres grupos de niveles,"T12-L1 0.428, L1-L2 0.417, L2-L3 0.417, L3-L4 0.417, L4-L5 0.370, L5-L6 0.370, L5-S 0.370 · global 0.404"
+solo sin supresión,sigma,S6,"σ por nivel, conjuntos con igual peso","T12-L1 0.432, L1-L2 0.406, L2-L3 0.435, L3-L4 0.428, L4-L5 0.403, L5-L6 0.407, L5-S 0.321 · global 0.407"
+solo sin supresión,sigma,S7,"σ por nivel, encogido hacia el global","T12-L1 0.428, L1-L2 0.403, L2-L3 0.428, L3-L4 0.420, L4-L5 0.414, L5-L6 0.404, L5-S 0.321 · global 0.404"
+solo sin supresión,sigma,S8,σ por nivel y cara,"T12-L1 0.428, L1-L2 0.403, L2-L3 0.429, L3-L4 0.420, L4-L5 0.414, L5-L6 0.404, L5-S 0.320 · global 0.404"
+solo sin supresión,sigma,S9,"σ por nivel, cota superior del 95 %","T12-L1 0.437, L1-L2 0.411, L2-L3 0.437, L3-L4 0.428, L4-L5 0.422, L5-L6 0.407, L5-S 0.326 · global 0.407"
+solo sin supresión,rho,R0,caras independientes (solo referencia),0.000
+solo sin supresión,rho,R1,Pearson,0.550
+solo sin supresión,rho,R2,Spearman llevado a Pearson,0.477
+solo sin supresión,rho,R3,"Pearson, conjuntos con igual peso",0.520
+solo sin supresión,rho,R4,Pearson sin el 1 % extremo,0.454
+solo sin supresión,rho,R5,Pearson por grupo de niveles,"0.550, T12-L1 0.489, L1-L2 0.546, L2-L3 0.546, L3-L4 0.546, L4-L5 0.602, L5-L6 0.602, L5-S 0.602"
+solo sin supresión,discos,D1,correlación entre discos vecinos,0.191
+solo sin supresión,discos,D2,parte común a las caras de la serie,0.148
+solo sin supresión,dist,E2,"t de Student, colas de todos los datos",4.500
+solo sin supresión,dist,E3,"t de Student, colas sin el 0,5 % extremo",5.862
+solo sin supresión,recta,B0,sin ajuste por magnitud,"0.542, 0.0000"
+solo sin supresión,recta,B1,mínimos cuadrados,"0.416, 0.0214"
+solo sin supresión,recta,B2,"mínimos cuadrados, conjuntos con igual peso","0.424, 0.0217"
+solo sin supresión,recta,B3,Theil–Sen,"0.348, 0.0157"
+solo sin supresión,recta,B4,medias por tramo,"0.418, 0.0211"
+solo sin supresión,recta,B5,mínimos cuadrados sin el 1 % extremo,"0.425, 0.0160"
+solo sin supresión,recta,B6,Huber,"0.388, 0.0153"
+solo sin supresión,recta,B7,"mediana, llevada a la media","0.375, 0.0211"
+solo sin supresión,recta,B8,mínimos cuadrados contra el ángulo de cada serie,"0.417, 0.0213"
+solo sin supresión,aref,A1,mediana conjunta,4.60
+solo sin supresión,aref,A2,media conjunta,5.90
+solo sin supresión,aref,A3,media de las medianas de cada conjunto,4.39
+solo sin supresión,aref,A4,4°,4.00
+solo sin supresión,aref,A5,5°,5.00
+solo sin supresión,aref,A6,6°,6.00
+solo sin supresión,aref,A7,3°,3.00
+solo sin supresión,aref,A8,mediana de los ángulos de cada serie,4.58
+solo sin supresión,aref,A9,media recortada al 10 %,5.07
+solo sin supresión,factor k de la grasa,K0,,1.000
+solo sin supresión,factor k de la grasa,K1,,1.713
+solo sin supresión,factor k de la grasa,K3,,1.711
+solo sin supresión,factor k de la grasa,K4,,1.776

@@ -1,0 +1,39 @@
+{
+  "python": "3.13.18",
+  "numpy": "2.4.6",
+  "scipy": "1.16.3",
+  "pandas": "2.2.3",
+  "SimpleITK": "2.5.8",
+  "cobb_rm_lumbar": "0.1.0",
+  "semilla": 2026,
+  "pliegues": 5,
+  "repeticiones_seleccion": 500,
+  "repeticiones_final": 2000,
+  "umbral": 10.0,
+  "umbral_grasa": -0.091,
+  "rejilla_de_multiplicadores": [
+    0.5,
+    0.7,
+    0.85,
+    1.0,
+    1.2,
+    1.4142,
+    1.6,
+    1.8,
+    2.0,
+    2.25,
+    2.5,
+    2.8,
+    3.2
+  ],
+  "rho_no_elegibles": [
+    "R0"
+  ],
+  "elegida": "regla",
+  "secciones": {
+    "angulo_v1": true,
+    "variantes": true,
+    "elegida": true,
+    "spider": true
+  }
+}

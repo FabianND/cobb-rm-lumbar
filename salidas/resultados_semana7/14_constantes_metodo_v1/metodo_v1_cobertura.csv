@@ -1,0 +1,17 @@
+grupo,tramo,estudios,series,cobertura_pct
+mendeley con supresión,"[0, 5)",13,24,95.83333333333334
+mendeley con supresión,"[5, 8)",5,6,83.33333333333334
+mendeley con supresión,"[8, 10)",4,5,80.0
+mendeley con supresión,"[10, 90)",2,3,100.0
+mendeley sin supresión,"[0, 5)",354,669,95.21674140508222
+mendeley sin supresión,"[5, 8)",144,240,92.91666666666667
+mendeley sin supresión,"[8, 10)",29,43,93.02325581395348
+mendeley sin supresión,"[10, 90)",17,28,96.42857142857143
+rsna con supresión,"[0, 5)",441,811,94.82120838471023
+rsna con supresión,"[5, 8)",232,371,95.14824797843666
+rsna con supresión,"[8, 10)",48,67,94.02985074626866
+rsna con supresión,"[10, 90)",37,69,89.85507246376811
+rsna sin supresión,"[0, 5)",708,1325,95.32075471698114
+rsna sin supresión,"[5, 8)",401,668,94.16167664670658
+rsna sin supresión,"[8, 10)",141,212,94.81132075471697
+rsna sin supresión,"[10, 90)",223,417,96.88249400479616
