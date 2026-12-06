@@ -1,0 +1,63 @@
+seccion,indicador,valor
+módulo,"columnas reproducidas (< 0,001°)",23 de 23
+marca de borde,mendeley · marca antigua · razón de DE,1.4
+marca de borde,mendeley · marca antigua · marcados entre ≥10°,33.3 %
+marca de borde,mendeley · marca nueva · razón de DE,
+marca de borde,mendeley · marca nueva · marcados entre ≥10°,9.5 %
+marca de borde,rsna · marca antigua · razón de DE,1.05
+marca de borde,rsna · marca antigua · marcados entre ≥10°,10.8 %
+marca de borde,rsna · marca nueva · razón de DE,
+marca de borde,rsna · marca nueva · marcados entre ≥10°,3.4 %
+T2 frente a STIR,mendeley T1,T2 probable: 100
+T2 frente a STIR,mendeley T2,"STIR probable: 3, T2 probable: 433, discordante: 74"
+T2 frente a STIR,rsna T1,T2 probable: 300
+T2 frente a STIR,rsna T2,"STIR probable: 592, T2 probable: 1161, discordante: 221"
+huellas de Mendeley,series distintas explicadas por el redondeo,14 de 14
+degeneración (RSNA),geometría (cuaderno 12) · por mm de altura discal,0.828 (0.794–0.864)
+degeneración (RSNA),geometría y degeneración · por mm de altura discal,0.862 (0.828–0.898)
+degeneración (RSNA),geometría y degeneración · por 5 puntos de grado total,1.140 (1.117–1.162)
+degeneración (RSNA),con huellas como efectos fijos · por mm de altura discal,0.877 (0.841–0.913)
+degeneración (RSNA),con huellas como efectos fijos · por 5 puntos de grado total,1.133 (1.110–1.156)
+lado de la convexidad,RSNA · p de homogeneidad entre huellas,0.2941
+TotalSpineSeg en CPU,men_0140_2 · forkserver y un proceso,"499.5 s, pico 10.47 GB, detenida: False"
+TotalSpineSeg en CPU,men_0166_1 · forkserver y un proceso,"507.4 s, pico 10.62 GB, detenida: False"
+TotalSpineSeg en CPU,men_0140_2 · como en el cuaderno 08,"1801.8 s, pico 11.81 GB, detenida: True"
+versión de TotalSpineSeg,comparación de versiones,pendiente: la celda 16 no terminó (requiere GPU)
+error por cara,"mendeley · altura [0.0, 3.0) mm",σ 0.835° (248 caras)
+error por cara,"mendeley · altura [3.0, 4.0) mm",σ 0.539° (848 caras)
+error por cara,"mendeley · altura [4.0, 5.0) mm",σ 0.459° (1420 caras)
+error por cara,"mendeley · altura [5.0, 6.0) mm",σ 0.459° (1716 caras)
+error por cara,"mendeley · altura [6.0, 7.0) mm",σ 0.397° (1710 caras)
+error por cara,"mendeley · altura [7.0, inf) mm",σ 0.329° (960 caras)
+error por cara,"rsna · altura [0.0, 3.0) mm",σ 0.709° (2092 caras)
+error por cara,"rsna · altura [3.0, 4.0) mm",σ 0.537° (5550 caras)
+error por cara,"rsna · altura [4.0, 5.0) mm",σ 0.492° (7038 caras)
+error por cara,"rsna · altura [5.0, 6.0) mm",σ 0.458° (6798 caras)
+error por cara,"rsna · altura [6.0, 7.0) mm",σ 0.423° (4836 caras)
+error por cara,"rsna · altura [7.0, inf) mm",σ 0.423° (2008 caras)
+error por cara (SPIDER manual),Pfirrmann 1,σ 0.115° (414 caras)
+error por cara (SPIDER manual),Pfirrmann 2,σ 0.232° (568 caras)
+error por cara (SPIDER manual),Pfirrmann 3,σ 0.426° (756 caras)
+error por cara (SPIDER manual),Pfirrmann 4,σ 0.334° (552 caras)
+error por cara (SPIDER manual),Pfirrmann 5,σ 0.314° (348 caras)
+error por cara (SPIDER manual),estrechamiento 0,σ 0.345° (1672 caras)
+error por cara (SPIDER manual),estrechamiento 1,σ 0.268° (966 caras)
+ruido y degeneración (RSNA),geometría y degeneración (celda 12) · por 5 puntos de grado total,1.140 (1.117–1.162)
+ruido y degeneración (RSNA),más el ángulo esperado por ruido · por 5 puntos de grado total,1.136 (1.114–1.158)
+ruido y degeneración (RSNA),más el ángulo esperado por ruido · por cada vez que se duplica el ruido esperado,2.589 (1.626–4.124)
+borde craneal,mendeley · cara inferior · razón de σ,2.41 (1.65–3.12)
+borde craneal,mendeley · cara superior · razón de σ,1.97 (1.50–2.36)
+borde craneal,rsna · cara inferior · razón de σ,1.98 (1.67–2.28)
+borde craneal,rsna · cara superior · razón de σ,2.34 (1.92–2.71)
+borde craneal,mendeley · estudios con algún disco en el borde craneal · cambio del ancho sin el disco,-1.09° (-2.73–0.36)
+borde craneal,mendeley · todos los estudios · cambio del ancho sin el disco,-0.13° (-0.58–0.29)
+borde craneal,rsna · estudios con algún disco en el borde craneal · cambio del ancho sin el disco,-0.33° (-1.44–0.83)
+borde craneal,rsna · todos los estudios · cambio del ancho sin el disco,-0.04° (-0.36–0.27)
+STIR dentro del protocolo,combinada (ponderada por estudios),1.13° (0.51–1.86)
+lado (SPIDER),manual · todos,"56.6 % (49.4–63.7), 196 series"
+lado (SPIDER),manual · ≥ 5°,"56.6 % (47.0–65.9), 113 series"
+lado (SPIDER),tss · todos,"59.7 % (52.5–66.6), 196 series"
+lado (SPIDER),tss · ≥ 5°,"59.3 % (49.4–68.6), 108 series"
+lado (SPIDER),manual y tss con el mismo signo · ≥ 5° en las dos,"94.2 % (87.8–97.8), 103 series"
+lado de la estenosis (RSNA),neural_foraminal_narrowing · peor en el lado cóncavo,83.3 % (76.9–88.5) de 174
+lado de la estenosis (RSNA),subarticular_stenosis · peor en el lado cóncavo,75.4 % (68.4–81.6) de 175

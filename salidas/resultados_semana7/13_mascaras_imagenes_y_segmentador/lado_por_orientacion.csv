@@ -1,0 +1,4 @@
+conjunto,orientacion,series_T1,negativo_pct,ic95_inf,ic95_sup
+mendeley,filas P · columnas I · normal R · cortes −normal,515,58.44660194174757,54.05488628877292,62.74081568965521
+rsna,filas P · columnas I · normal R · cortes −normal,1266,58.135860979462876,55.36255088880735,60.871302428435314
+rsna,filas P · columnas I · normal R · cortes +normal,706,58.640226628895185,54.90683414254839,62.301112446788224

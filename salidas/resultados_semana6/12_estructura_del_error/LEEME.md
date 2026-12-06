@@ -1,0 +1,46 @@
+# Cuaderno 12 · archivos generados
+
+Análisis exploratorios sobre las tablas de los cuadernos 03, 05, 09, 10 y 11. RSNA aparece solo en agregados; las tablas por serie corresponden a Mendeley y SPIDER (CC BY 4.0).
+
+- `LEEME.md`
+- `calidad_coeficientes_estandarizados.csv`
+- `calidad_evaluacion_cruzada.csv`
+- `calidad_objetivo_corregido.csv`
+- `cobertura_descriptivo_mendeley.csv`
+- `cobertura_modelo_mendeley.csv`
+- `entorno.json`
+- `error_por_cara_correlacion.csv`
+- `error_por_cara_por_nivel.csv`
+- `error_por_cara_por_nivel.png`
+- `formulas_verificacion_geometrica.csv`
+- `geometria_correlaciones.csv`
+- `geometria_lumbar_mendeley.csv`
+- `geometria_modelo_por_conjunto.csv`
+- `incertidumbre_centrada_clasificacion.csv`
+- `incertidumbre_centrada_cobertura.csv`
+- `incertidumbre_centrada_por_serie_mendeley.csv`
+- `incertidumbre_clasificacion.csv`
+- `incertidumbre_cobertura.csv`
+- `incertidumbre_cobertura_por_tramo.csv`
+- `incertidumbre_por_serie_mendeley.csv`
+- `lado_de_la_convexidad.csv`
+- `limites_forma_de_las_diferencias.csv`
+- `limites_por_tramo.csv`
+- `limites_segun_magnitud.csv`
+- `limites_segun_magnitud.png`
+- `mendeley_por_decada.csv`
+- `mendeley_sensibilidad_sin_menores.csv`
+- `par_elegido_mismo_par_t1_t2.csv`
+- `par_elegido_pares_casi_maximos.csv`
+- `piso_empirico_por_discos.csv`
+- `piso_empirico_resumen.csv`
+- `proporciones_tres_conjuntos.csv`
+- `requisitos_exactos.txt`
+- `resumen_para_el_metodo.csv`
+- `resumen_para_el_metodo_error.csv`
+- `rsna_homogeneidad_entre_huellas.csv`
+- `rsna_huellas_con_20_o_mas_estudios.csv`
+- `spider_acuerdo_t1_t2_tss.csv`
+- `spider_angulos_regla_del_articulo.csv`
+- `spider_componentes_de_varianza.csv`
+- `spider_sesgo_de_seleccion_del_maximo.csv`

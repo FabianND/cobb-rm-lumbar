@@ -1,0 +1,7 @@
+conjunto,variables,estudios,spearman,p
+mendeley,n_discos · longitud_lumbar_mm,513,-0.6568869468263131,1.1546837600720144e-64
+mendeley,altura_discal_mm · angulo_lumbar_eje_lateral,513,-0.10420364302455232,0.018233910073887215
+mendeley,longitud_lumbar_mm · angulo_lumbar_eje_lateral,513,-0.07296306488497509,0.09879031343655581
+rsna,n_discos · longitud_lumbar_mm,1970,-0.5246902497189052,8.515374154132267e-140
+rsna,altura_discal_mm · angulo_lumbar_eje_lateral,1970,-0.30377384863164714,2.486199153824494e-43
+rsna,longitud_lumbar_mm · angulo_lumbar_eje_lateral,1970,-0.2719915130135941,9.382646840445242e-35

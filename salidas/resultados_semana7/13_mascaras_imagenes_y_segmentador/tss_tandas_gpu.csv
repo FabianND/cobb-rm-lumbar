@@ -1,0 +1,16 @@
+carpeta,version,series,segundos,codigo_salida,detenida_por_tiempo,memoria_pico_gb,ultima_linea
+version_20260807,20260807,10,398.7,0,False,11.94,done with 156_t1
+version_20260807,20260807,10,412.7,0,False,11.08,done with 202_t1
+version_20260807,20260807,10,436.8,0,False,11.14,done with 239_t1
+version_20260807,20260807,10,360.6,0,False,11.08,done with 44_t1
+version_20260807,20260807,10,354.7,0,False,15.37,done with 98_t1
+version_20261119,20261119,10,396.7,0,False,11.23,done with 156_t1
+version_20261119,20261119,10,394.8,0,False,11.37,done with 202_t1
+version_20261119,20261119,10,428.7,0,False,14.7,done with 239_t1
+version_20261119,20261119,10,366.6,0,False,11.07,done with 44_t1
+version_20261119,20261119,10,352.7,0,False,11.13,done with 98_t1
+espejo,20260807,10,402.7,0,False,11.22,done with 156_t1_espejo
+espejo,20260807,10,400.7,0,False,23.3,done with 202_t1_espejo
+espejo,20260807,10,448.8,0,False,11.23,done with 239_t1_espejo
+espejo,20260807,10,372.7,0,False,31.7,done with 44_t1_espejo
+espejo,20260807,10,352.8,0,False,11.34,done with 98_t1_espejo

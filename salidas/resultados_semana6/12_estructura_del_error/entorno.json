@@ -1,0 +1,11 @@
+{
+  "python": "3.13.18",
+  "numpy": "2.4.6",
+  "scipy": "1.16.3",
+  "pandas": "2.2.3",
+  "matplotlib": "3.10.0",
+  "semilla": 2026,
+  "remuestreos": 2000,
+  "remuestreos_por_serie": 500,
+  "umbral": 10.0
+}

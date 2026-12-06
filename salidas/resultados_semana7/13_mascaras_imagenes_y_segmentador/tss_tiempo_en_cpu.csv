@@ -1,0 +1,4 @@
+serie,condicion,nucleos,ram_gb,segundos,codigo_salida,detenida_por_tiempo,memoria_pico_gb,ultima_linea,voxeles_identicos_gpu_pct,dice_min_gpu,dice_mediano_gpu
+men_0140_2,forkserver y un proceso,2,12.7,499.5,0,False,10.47,Removing step2_raw,99.9986328125,0.999597261377366,0.9999091817273635
+men_0166_1,forkserver y un proceso,2,12.7,507.4,0,False,10.62,Removing step2_raw,99.99932183159721,0.9996894409937889,1.0
+men_0140_2,como en el cuaderno 08,2,12.7,1801.8,-9,True,11.81,Transforming labels to input images space:,,,

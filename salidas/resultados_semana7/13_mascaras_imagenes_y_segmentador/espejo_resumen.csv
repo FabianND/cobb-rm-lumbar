@@ -1,0 +1,9 @@
+,valor
+series,50.0
+"signo invertido en el espejo (ángulos ≥ 2°), %",95.74468085106383
+"negativos en las originales, %",52.0
+"positivos en los espejos, %",48.0
+|suma de signos| mediana (°),0.6175054341090043
+|suma de signos| máxima (°),8.936370154288326
+"máscaras idénticas tras deshacer el espejo, %",0.0
+Dice mínimo de cualquier estructura,0.6526315789473685

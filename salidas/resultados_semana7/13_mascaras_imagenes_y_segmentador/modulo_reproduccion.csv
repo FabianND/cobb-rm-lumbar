@@ -1,0 +1,24 @@
+tabla,columna,series,nulos_distintos,dif_max,cumple
+cuaderno 10,angulo_eje_lateral,4971,0,7.105427357601002e-15,True
+cuaderno 10,con_signo_eje_lateral,4971,0,7.105427357601002e-15,True
+cuaderno 10,disco_caudal_eje_lateral,4971,0,0.0,True
+cuaderno 10,disco_craneal_eje_lateral,4971,0,0.0,True
+cuaderno 10,incl_sag_par_eje_lateral,4971,0,0.0,True
+cuaderno 10,angulo_arctan,4971,0,7.105427357601002e-15,True
+cuaderno 10,con_signo_arctan,4971,0,7.105427357601002e-15,True
+cuaderno 10,disco_caudal_arctan,4971,0,0.0,True
+cuaderno 10,disco_craneal_arctan,4971,0,0.0,True
+cuaderno 10,incl_sag_par_arctan,4971,0,0.0,True
+cuaderno 10,angulo_arcsen,4971,0,7.105427357601002e-15,True
+cuaderno 10,con_signo_arcsen,4971,0,7.105427357601002e-15,True
+cuaderno 10,disco_caudal_arcsen,4971,0,0.0,True
+cuaderno 10,disco_craneal_arcsen,4971,0,0.0,True
+cuaderno 10,incl_sag_par_arcsen,4971,0,0.0,True
+cuaderno 11,angulo_lumbar_eje_lateral,4969,0,3.552713678800501e-15,True
+cuaderno 11,angulo_lumbar_arctan,4969,0,3.552713678800501e-15,True
+cuaderno 12 · SPIDER manual,angulo_eje_lateral,447,0,3.552713678800501e-15,True
+cuaderno 12 · SPIDER tss,angulo_eje_lateral,447,0,7.105427357601002e-15,True
+cuaderno 12 · acuerdo Mendeley,sesgo,510,0,3.8163916471489756e-17,True
+cuaderno 12 · acuerdo Mendeley,ancho_limites,510,0,0.0,True
+cuaderno 12 · acuerdo Mendeley,cr,510,0,0.0,True
+cuaderno 12 · acuerdo Mendeley,icc_a1,510,0,1.1102230246251565e-16,True

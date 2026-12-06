@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cobb-rm-lumbar"
+version = "0.1.0"
+description = "Funciones de medición del ángulo coronal lumbar en RM sagital (regla del artículo, fórmulas, acuerdo, etiquetas y planos). Solo investigación; no es un dispositivo médico."
+license = {text = "Apache-2.0"}
+authors = [{name = "Edwar Fabian Nossa Díaz"}]
+requires-python = ">=3.10"
+dependencies = ["numpy", "pandas", "scipy"]
+
+[project.optional-dependencies]
+imagen = ["SimpleITK", "scikit-image", "requests"]
+pruebas = ["pytest"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["lento: necesita red, Tiger y scikit-image (se omite en la integración continua)"]

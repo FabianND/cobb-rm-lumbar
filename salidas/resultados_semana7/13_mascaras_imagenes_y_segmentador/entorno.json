@@ -1,0 +1,31 @@
+{
+  "python": "3.13.18",
+  "numpy": "2.4.6",
+  "scipy": "1.16.3",
+  "pandas": "2.2.3",
+  "matplotlib": "3.10.0",
+  "SimpleITK": "2.5.8",
+  "scikit-image": "0.25.2",
+  "cobb_rm_lumbar": "0.1.0",
+  "totalspineseg": {
+    "20260807": "20260807 2.6.2 2.14.1+cu130",
+    "20261119": "20261119 2.6.2 2.14.1+cu130"
+  },
+  "gpu_en_esta_sesion": false,
+  "segmentacion_con_gpu": true,
+  "semilla": 2026,
+  "remuestreos": 2000,
+  "umbral": 10.0,
+  "secciones": {
+    "modulo": true,
+    "borde": true,
+    "stir": true,
+    "huellas_mendeley": true,
+    "degeneracion": true,
+    "lado": true,
+    "tss_cpu": true,
+    "tss_version": true,
+    "comprobaciones": true,
+    "espejo": true
+  }
+}
