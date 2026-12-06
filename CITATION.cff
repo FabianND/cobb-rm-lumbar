@@ -19,6 +19,10 @@ abstract: >-
   datasets with the same segmenter and formulas, together with exploratory 
   technical checks of image edges, fat-suppressed comparison sequences, the  
   sign of the angle and the segmenter, and a shared module with automated tests. 
+  Version 1.0.0 closes the stage with public data: it adds the written
+  definition of method v1 (docs/metodo_v1.md, with an English translation),
+  registered on OSF before any comparison with clinical reference
+  measurements, and the notebook that fixes its constants.
   Not a medical device; not for diagnosis.
 
 type: software
@@ -29,7 +33,7 @@ authors:
     affiliation: "Escuela Colombiana de Ingeniería Julio Garavito; Universidad del Rosario"
 license: Apache-2.0
 repository-code: "https://github.com/FabianND/cobb-rm-lumbar"
-version: "0.0.6"
+version: "1.0.0"
 date-released: "2026-12-06"
 doi: "10.5281/zenodo.23410108"
 identifiers:
@@ -51,6 +55,9 @@ identifiers:
   - type: doi
     value: "10.5281/zenodo.23889556"
     description: "DOI de la versión v0.0.5"
+  - type: doi
+    value: "10.5281/zenodo.24898337"
+    description: "DOI de la versión v0.0.6"
 keywords:
   - scoliosis
   - Cobb angle
@@ -151,7 +158,8 @@ references:
     authors:
       - name: "NeuroPoly (Polytechnique Montréal)"
     repository-code: "https://github.com/neuropoly/totalspineseg"
-    version: "20260807"
+    version: "20261119"
+    notes: "Version frozen in method v1 (weights r20260730). Earlier notebooks used 20260807; notebook 13 found angle differences below 0.04 degrees between the two."
     license: LGPL-3.0
   - type: report
     title: "Automated and semi-automated measurement of coronal spinal curvature and detection of scoliosis on MRI and CT in adults: a scoping review protocol"
@@ -200,3 +208,11 @@ references:
         orcid: "https://orcid.org/0009-0002-1941-0985"
     year: 2026
     doi: "10.17605/OSF.IO/KP5DU"
+  - type: report
+    title: "Method v1: supine lumbar coronal angle with per-measurement uncertainty from routine sagittal lumbar MRI, frozen before comparison with the radiographic Cobb angle"
+    authors:
+      - family-names: "Nossa Díaz"
+        given-names: "Edwar Fabian"
+        orcid: "https://orcid.org/0009-0002-1941-0985"
+    year: 2026
+    doi: "10.17605/OSF.IO/S9YKZ"
