@@ -15,9 +15,11 @@ abstract: >-
   results. Version 0.0.6 adds an exploratory analysis of the structure of the
   measurement error (agreement as a function of angle magnitude, error by
   vertebral level, empirical noise floor, stability of the selected disc pair
-  and a per-measurement uncertainty interval) and a comparison of the three
-  datasets with the same segmenter and formulas. Not a medical device; not
-  for diagnosis.
+  and a per-measurement uncertainty interval)   and a comparison of the three 
+  datasets with the same segmenter and formulas, together with exploratory 
+  technical checks of image edges, fat-suppressed comparison sequences, the  
+  sign of the angle and the segmenter, and a shared module with automated tests. 
+  Not a medical device; not for diagnosis.
 
 type: software
 authors:
@@ -28,7 +30,7 @@ authors:
 license: Apache-2.0
 repository-code: "https://github.com/FabianND/cobb-rm-lumbar"
 version: "0.0.6"
-date-released: "2026-11-28"
+date-released: "2026-12-06"
 doi: "10.5281/zenodo.23410108"
 identifiers:
   - type: doi
