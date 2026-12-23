@@ -12,7 +12,7 @@
 
 Cada año se realizan muchísimas resonancias magnéticas lumbares, sobre todo por dolor de espalda. Aunque estas imágenes contienen información sobre la geometría de la columna vertebral, la evaluación de la escoliosis continúa basándose principalmente en radiografías de pie y en la medición del ángulo de Cobb.
 
-El proyecto **PRL** (Proyecto de investigación sobre la curvatura coronal lumbar en RM) explora una posibilidad: aprovechar las resonancias magnéticas lumbares sagitales de rutina para estimar automáticamente la curvatura coronal lumbar mediante un procedimiento reproducible, cuantificar su incertidumbre y estudiar hasta dónde puede llegar esta aproximación.
+El **Proyecto de Radiología Lumbar (PRL)** investiga la curvatura coronal lumbar en resonancia magnética y explora una posibilidad: aprovechar las resonancias magnéticas lumbares sagitales de rutina para estimar automáticamente la curvatura coronal lumbar mediante un procedimiento reproducible, cuantificar su incertidumbre y estudiar hasta dónde puede llegar esta aproximación.
 
 No se trata simplemente de aplicar un algoritmo existente. El trabajo comprende la reproducción independiente de métodos publicados, la evaluación de sus limitaciones, el análisis de su comportamiento en diferentes conjuntos de datos y la construcción de un procedimiento abierto que pueda ser examinado y reproducido por otros investigadores.
 
@@ -29,6 +29,16 @@ No se trata simplemente de aplicar un algoritmo existente. El trabajo comprende 
 El procedimiento parte de imágenes sagitales de resonancia magnética lumbar. Mediante segmentación automática se identifican las estructuras vertebrales y los discos intervertebrales; posteriormente, se utiliza su geometría para estimar la orientación de los espacios discales y obtener un ángulo coronal lumbar acompañado de una estimación de incertidumbre.
 
 El resultado es una medida experimental que busca caracterizar la curvatura observada en la resonancia, no una medición radiográfica de Cobb equivalente.
+
+## El método en funcionamiento
+
+**PRL | Proyecto de Radiología Lumbar.** Software de investigación que estima el ángulo coronal lumbar, con su intervalo, a partir de resonancias sagitales de rutina. No es un dispositivo médico ni está validado clínicamente. ¿Tienes preguntas, críticas o ideas para validarlo? [Abre un issue](https://github.com/FabianND/cobb-rm-lumbar/issues) y lo conversamos.
+
+https://github.com/user-attachments/assets/fc09ca13-16b0-451e-b8bc-d6835430364c
+
+<sub>Demostración de 2 min 27 s: carga de una resonancia, segmentación y medición automáticas, resultado con su intervalo e informe.  Imágenes: Sudirman, S. <i>et al.</i> (2019). «Lumbar Spine MRI Dataset», Mendeley Data, V2. <a href="https://doi.org/10.17632/k57fr854j2.2">doi:10.17632/k57fr854j2.2</a>. Licencia <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Se muestran con la segmentación y las mediciones que añade el aplicativo.</sub>
+
+El aplicativo del video es un desarrollo cerrado y no se distribuye en este repositorio. El método que utiliza sí está publicado aquí, con su [descripción completa](docs/metodo_v1.md) y su [código](src/). Se puede solicitar el acceso al aplicativo por mensaje directo.
 
 ## Lo que se ha conseguido
 
@@ -59,10 +69,10 @@ En lugar de limitarse a una prueba de concepto, el proyecto ha recorrido varias 
 Esa diferencia no se quedó en la teoría. Al rotar caras de discos reales y comparar cada fórmula con el borde que se ve en la proyección coronal, el eje lateral proyectado fue el que menos se alejó, sobre todo en los discos más inclinados.
 
 <p align="center">
-  <img src="docs/figuras/tres_formulas_spider.png" width="900" alt="Error medio de arctan(nx/nz), arcsen(nx) y el eje lateral proyectado según la inclinación de la cara del disco, en 58.688 caras de discos reales de SPIDER">
+  <img src="docs/figuras/tres_formulas_spider.png" width="900" alt="Error medio de arctan(nx/nz), arcsen(nx) y el eje lateral proyectado según la inclinación total de la cara del disco, en 58.688 caras de discos reales de SPIDER">
 </p>
 
-<sub>Error absoluto medio de cada fórmula frente al borde visible en la proyección coronal, por tramos de inclinación de la cara hacia delante o hacia atrás, en 58.688 caras de discos reales del conjunto SPIDER (licencia CC BY 4.0) rotadas artificialmente. Por encima de 50°, el error medio es de 16,6° con arctan(n<sub>x</sub>/n<sub>z</sub>), 9,0° con arcsen(n<sub>x</sub>) y 5,0° con el eje lateral proyectado.</sub>
+<sub>Error absoluto medio de cada fórmula frente al borde visible en la proyección coronal, por tramos de inclinación total de la cara, en 58.688 caras de discos reales del conjunto SPIDER (licencia CC BY 4.0) rotadas artificialmente. Por encima de 50°, el error medio es de 16,6° con arctan(n<sub>x</sub>/n<sub>z</sub>), 9,0° con arcsen(n<sub>x</sub>) y 5,0° con el eje lateral proyectado.</sub>
 
 **Cierre de la etapa 1: el método v1.** Todo lo anterior desembocó en la definición del método v1. Quedaron fijados los valores y parámetros que orientarán el protocolo de investigación de la siguiente etapa, el procedimiento se escribió paso a paso en [`docs/metodo_v1.md`](docs/metodo_v1.md) ([versión en inglés](docs/method_v1_english.md)) y se [registró en OSF](https://doi.org/10.17605/OSF.IO/S9YKZ) antes de cualquier comparación con mediciones clínicas. Con la versión [v1.0.0](https://github.com/FabianND/cobb-rm-lumbar/releases/tag/v1.0.0), el proyecto termina su etapa con datos públicos y queda listo para la evaluación con pacientes reales.
 
@@ -159,7 +169,9 @@ Los resultados actuales permiten estudiar propiedades técnicas del procedimient
 
 El código desarrollado para este proyecto se distribuye bajo licencia [Apache-2.0](LICENSE).
 
-Los conjuntos de datos externos conservan sus respectivas licencias, condiciones de acceso y restricciones de uso. El repositorio no redistribuye los conjuntos originales; algunas figuras de este README muestran cortes o reconstrucciones derivadas de SPIDER y del Lumbar Spine MRI Dataset de Mendeley, ambos publicados con licencia CC BY 4.0. De RSNA solo se conservan resultados agregados.
+Los conjuntos de datos externos conservan sus respectivas licencias, condiciones de acceso y restricciones de uso. El repositorio no redistribuye los conjuntos originales; algunas figuras de este README muestran cortes o reconstrucciones derivadas de SPIDER y del Lumbar Spine MRI Dataset de Mendeley, ambos publicados con licencia CC BY 4.0. El video de demostración también muestra imágenes de este último conjunto. De RSNA solo se conservan resultados agregados.
+
+El aplicativo que aparece en el video no forma parte de este repositorio ni está cubierto por su licencia.
 
 ---
 
@@ -167,11 +179,13 @@ Los conjuntos de datos externos conservan sus respectivas licencias, condiciones
 
 **Could routine lumbar MRI provide additional information about spinal curvature?**
 
-PRL is an open research project investigating the automatic estimation of lumbar coronal curvature from routine sagittal MRI.
+PRL (*Proyecto de Radiología Lumbar*, Lumbar Radiology Project) is an open research project investigating the automatic estimation of lumbar coronal curvature from routine sagittal MRI.
 
 Starting from a method published in *European Radiology* (2024), the project has independently reproduced the approach, examined its technical limitations and evaluated its behaviour using more than 5,000 MRI series from three public datasets: SPIDER, RSNA LumbarDISC and the Mendeley Lumbar Spine MRI Dataset.
 
 The work has progressed beyond initial implementation to include reproducibility analyses, uncertainty estimation, segmentation assessment, automated software tests and a geometric formula of its own for disc inclination. Stage 1 closes with method v1: its values and parameters are fixed, the procedure is written down ([`docs/method_v1_english.md`](docs/method_v1_english.md)) and [registered on OSF](https://doi.org/10.17605/OSF.IO/S9YKZ), and release [v1.0.0](https://github.com/FabianND/cobb-rm-lumbar/releases/tag/v1.0.0) marks that the project is ready for clinical evaluation.
+
+A [demonstration video](#el-método-en-funcionamiento) shows the method running in a desktop application. The application is closed and is not distributed here; the method and its code remain open in this repository.
 
 **The next challenge is clinical validation.**
 
